@@ -1,4 +1,4 @@
-#  
+#  kaizen custom Scripts offers the most advanced kaizen Script, with no clip and infinite resources. Perfect for dominating any match.
 
 
 
